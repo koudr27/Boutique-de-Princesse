@@ -1,0 +1,6 @@
+{
+  "name": "Boutique de Princesse",
+  "description": "Boutique de Princesse — ملابس نسائية شبابية في الجزائر العاصمة · اقل سعر في الجزائر",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,645 @@
+{
+  "products": [
+    {
+      "id": 9001,
+      "name": "جاكيت رياضي بأزرار صينية Veste Chinoise",
+      "category": "جاكينات ومعاطف",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_8_9d7pBJF8QbzB4riQBetOA-1797443742397_101f753e.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أزرق دينيم",
+          "hex": "#4B6F99",
+          "image": 0
+        },
+        {
+          "name": "عنابي",
+          "hex": "#692434",
+          "image": 0
+        },
+        {
+          "name": "أسود",
+          "hex": "#141414",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 9002,
+      "name": "هودي بسحاب بيج أوفرسايز",
+      "category": "هوديز وسويت شيرت",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_10_5uWgbSDm-p_BW5tB3kmA3-1793968861935_04551c35.jpeg",
+        "/assets/aistudio/imgi_32_kSl_KM211uX4TSi-7qIHn-1797353513572_0cdd6946.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "بيج كريمي",
+          "hex": "#E4D8C1",
+          "image": 0
+        },
+        {
+          "name": "رمادي فاتح",
+          "hex": "#B4B7BC",
+          "image": 1
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 9003,
+      "name": "جاكيت جلد بحزام وسحاب دائري",
+      "category": "جاكينات ومعاطف",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_33_vtTVPXcrPjlXQE9FE2_RX-1797428450227_908e9025.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "عنابي",
+          "hex": "#681E2B",
+          "image": 0
+        },
+        {
+          "name": "أسود",
+          "hex": "#141414",
+          "image": 0
+        },
+        {
+          "name": "بني شوكولا",
+          "hex": "#4B2E22",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 9004,
+      "name": "طقم رياضي هودي بسحاب وسروال واسع",
+      "category": "أطقم رياضية",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_15_2uW6nvQ8Tc-tszYzzAhrL-1797436428793_70268e16.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "رمادي ميلانج",
+          "hex": "#B6BBC2",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 9005,
+      "name": "جينز باغي بنجوم Y2K",
+      "category": "بنطالون وسراويل",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_12_OuQXS6TSHx5pP41GMnIMt-1794846821878_4c106d8e.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أزرق دينيم",
+          "hex": "#344B6E",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "36",
+        "38",
+        "40",
+        "42"
+      ]
+    },
+    {
+      "id": 9006,
+      "name": "هودي سباقات Ferrari أحمر وأسود",
+      "category": "هوديز وسويت شيرت",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_30_-VYu5upZ2S6A_1wRshf7N-1797428769943_c8f0636c.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أحمر وأسود",
+          "hex": "#C8102E",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 9007,
+      "name": "جاكيت فارسيتي DREAMS بقبعة",
+      "category": "جاكينات ومعاطف",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_31_HCKWlmBWufAWCS8zxrmFF-1790345095395_1a5c35be.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أسود وكاميل",
+          "hex": "#8F532E",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 9008,
+      "name": "قميص الجزائر الرياضي أسود ووردي",
+      "category": "قمصان رياضية",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_39_nPpPqUxeG_FbZZVssckJE-1790689470311_2c310479.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أسود ووردي",
+          "hex": "#E11D74",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 9009,
+      "name": "قميص برشلونة الرياضي الوردي",
+      "category": "قمصان رياضية",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_40_F0z12TvPlFsKe8_SCJsGm-1790690799961_ebf248f1.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "وردي وأبيض",
+          "hex": "#EC4899",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 9010,
+      "name": "قميص البرازيل الرياضي الأزرق",
+      "category": "قمصان رياضية",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_38_MwX7UXqpbzv1R9bmXnbpT-1790688731134_1de3c925.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أزرق ملكي",
+          "hex": "#1D4ED8",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 9011,
+      "name": "قميص ريال مدريد الرياضي الأزرق",
+      "category": "قمصان رياضية",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_41_AD-cpC6Vj1Rqn6Z1FpG5Z-1790691627601_0b91bddc.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أزرق",
+          "hex": "#1E40AF",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 9012,
+      "name": "بلوزة طويلة Lucky Feeling 66",
+      "category": "تيشيرتات وقمصان",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_11_Flh-4iwxAi4u5Vxa1_ENy-1794838732797_b8943ae5.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أبيض ووردي",
+          "hex": "#F472B6",
+          "image": 0
+        },
+        {
+          "name": "أسود",
+          "hex": "#171717",
+          "image": 0
+        },
+        {
+          "name": "وردي فاتح",
+          "hex": "#F9A8D4",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 9013,
+      "name": "تيشيرت AMG Petronas Racing",
+      "category": "تيشيرتات وقمصان",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_35_PP_CVoszSKdtMifO9KhGU-1790355989560_8bfa73b9.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أسود",
+          "hex": "#111111",
+          "image": 0
+        },
+        {
+          "name": "أبيض",
+          "hex": "#F8FAFC",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 9014,
+      "name": "توب قصير بأكمام طويلة Calif State 1849",
+      "category": "تيشيرتات وقمصان",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_36_sDFu3joHXEKU2YBNCvHgw-1797436321837_5a5cab1c.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أبيض وأسود",
+          "hex": "#1F2937",
+          "image": 0
+        },
+        {
+          "name": "بيج وبني",
+          "hex": "#5C3A28",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 9015,
+      "name": "سويت شيرت SPEED Racing",
+      "category": "هوديز وسويت شيرت",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_26_8d1RKt4Zt8JwwpvUefirv-1797353047808_36514fcb.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أسود",
+          "hex": "#141414",
+          "image": 0
+        },
+        {
+          "name": "أبيض",
+          "hex": "#F8FAFC",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 9016,
+      "name": "سويت شيرت بياقة سحاب New York Brooklyn",
+      "category": "هوديز وسويت شيرت",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_29_RqB-SyKtexGBJjgKZ_oT--1790809243813_d5be0d9f.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أبيض كريمي",
+          "hex": "#F6F3EB",
+          "image": 0
+        },
+        {
+          "name": "بني",
+          "hex": "#5C4A3B",
+          "image": 0
+        },
+        {
+          "name": "بيج",
+          "hex": "#DDD1B8",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 9017,
+      "name": "جيلي منفوخ بسحاب ثنائي الألوان",
+      "category": "جاكينات ومعاطف",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_18_R-KmDcAraOLizfQhK8-sD-1797439759163_3a288f29.jpeg",
+        "/assets/aistudio/imgi_17_FoT-NHejV-TlXhUmoHNvn-1797439844406_23a62c99.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "بيج فاتح",
+          "hex": "#EDE3C8",
+          "image": 0
+        },
+        {
+          "name": "كحلي",
+          "hex": "#1E2538",
+          "image": 0
+        },
+        {
+          "name": "أسود",
+          "hex": "#141414",
+          "image": 1
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 9018,
+      "name": "جينز باغي واسع بني مغسول",
+      "category": "بنطالون وسراويل",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_16_iLA-ZaOWBfCq5KeatXtFm-1797440360827_b1836d64.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "بني فحمي",
+          "hex": "#4B3E39",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "36",
+        "38",
+        "40",
+        "42"
+      ]
+    },
+    {
+      "id": 9019,
+      "name": "سروال رياضي بخطوط جانبية",
+      "category": "بنطالون وسراويل",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_23_PLnxqWZiSY6oQZHAtVIEe-1797436355627_917bd31c.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أبيض",
+          "hex": "#F3F4F6",
+          "image": 0
+        },
+        {
+          "name": "رمادي",
+          "hex": "#9CA3AF",
+          "image": 0
+        },
+        {
+          "name": "أسود",
+          "hex": "#111827",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": 9020,
+      "name": "قبعات بيسبول NY كلاسيكية ووردية",
+      "category": "حقائب وإكسسوارات",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_42_vAJ8Eq6tOasXQ_NHpcFik-1797353203124_4c3a7e3c.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أسود ووردي",
+          "hex": "#F472B6",
+          "image": 0
+        },
+        {
+          "name": "أسود وأبيض",
+          "hex": "#E5E7EB",
+          "image": 0
+        },
+        {
+          "name": "أسود بالكامل",
+          "hex": "#111111",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "مقاس موحد"
+      ]
+    },
+    {
+      "id": 9021,
+      "name": "قلادات قلب لامعة بخيط جلدي",
+      "category": "حقائب وإكسسوارات",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_43_ilXl1qNA9NpTkhUqID8ag-1772572115600_60fd20a9.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أبيض",
+          "hex": "#F3F4F6",
+          "image": 0
+        },
+        {
+          "name": "أسود",
+          "hex": "#171717",
+          "image": 0
+        },
+        {
+          "name": "أحمر ياقوتي",
+          "hex": "#B91C1C",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "مقاس موحد"
+      ]
+    },
+    {
+      "id": 9022,
+      "name": "حزام أسود بإبزيم معدني D",
+      "category": "حقائب وإكسسوارات",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_44_LQxZGj2jG9QILj4nUeC5J-1777944788114_607c325f.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أسود وفضي",
+          "hex": "#18181B",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "مقاس موحد"
+      ]
+    },
+    {
+      "id": 9023,
+      "name": "حذاء رياضي High-Top Y2K",
+      "category": "أحذية رياضية",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_13_aFSPc_heUrwWncD0ehxTN-1771619904329_4f45db03.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أبيض",
+          "hex": "#F8FAFC",
+          "image": 0
+        },
+        {
+          "name": "رمادي وأبيض",
+          "hex": "#9CA3AF",
+          "image": 0
+        },
+        {
+          "name": "أسود وأبيض",
+          "hex": "#18181B",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "37",
+        "38",
+        "39",
+        "40"
+      ]
+    },
+    {
+      "id": 9024,
+      "name": "بلوزة مخططة أوفرسايز بأكمام طويلة",
+      "category": "تيشيرتات وقمصان",
+      "price": 0,
+      "images": [
+        "/assets/aistudio/imgi_27_2KoSdtZLZLk7YkS1p3ylw-1790356663252_fab7bee4.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "أبيض مخطط",
+          "hex": "#F3F4F6",
+          "image": 0
+        },
+        {
+          "name": "رمادي مخطط",
+          "hex": "#9CA3AF",
+          "image": 0
+        },
+        {
+          "name": "أسود مخطط",
+          "hex": "#18181B",
+          "image": 0
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    }
+  ]
+}
